@@ -1,0 +1,191 @@
+<html>
+<head>
+    <title>SALON AND BEAUTY SHOP</title>
+    <style>
+        body{
+            background-image:url("186532.jpg");
+            background-size: cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+            min: height 100vp;
+            font-family:Arial,sans-serif;
+            font: size 100px;
+            margin:20px;
+        }
+        h{
+            color:purple;
+            text-align:center;
+        }
+        form(
+            background-color:white;
+            padding:20px;
+            border-radius:20px;
+            margin:auto;
+        )
+        input,select,text area{
+            padding:9px;
+            margin:6px;
+            width:95%;
+            border:1px solid pink;
+            border-radius:5px;
+            box-sizing:border-box;
+        }
+        {
+            input[type="checkbox"],
+            input[type="radio"]{
+                width:auto;
+        }
+        button{
+            background-color: chocolate;
+            color:white;
+            padding:none;
+            border-radius:6px;
+            margin:5px;
+            cursor:pointer;
+        }
+        buttton:hover{
+            background-color:deeppink;
+        }
+        .total{
+            background-color:lavender;
+            padding:15px;
+            font-size:20px;
+            font-weight:bold;
+            color:purple;
+            border-radius:8px;
+        }
+        .message {
+            color:green;
+            font-weight:bold;
+        }
+    </style>
+    </head>
+        <body>
+             <a href="lists.html">LISTS</a>
+             <a href="tables.html">TABLES</a>
+             <a href="index.html">HOME</a>
+            <h1>WELCOME TO OUR SALON</h1>
+            <h2 style="text-align:center;">
+                Beauty,Style and Elegance
+            </h2>
+
+            <form id="Salon form">
+                <h2>Book/Order Salon Items</h2>
+                <label>Your Name:</label><br>
+                <input type="text" placeholder="AnnieCassie" required>
+                <br><br>
+                <label>Phone Number:</label><br>
+                <input type="tel" placeholder="07XX XXX XXX" required>
+                <br><br>
+                <label>Email Address:<label><br>
+                <input type="email" placeholder="anncassie023.co.ke@gmail.com" required>
+                <br><br>
+                <label>Gender;</label><br>
+                <input type="radio" name="gender" value="Female">
+                Female
+
+                <input type="radio" name="gender" value="Male">
+                Male
+
+                <br><br>
+                <label>Choose service:</label><br>
+                <select id="service" required>
+                    <option value"data-price=0">
+                        select service
+                    </option>
+                    <option value="Knotless braids" data-price="2500">
+                        Knotless braids-Ksh 2,500
+                    </option>
+                    <option value="Box braids" data-price="2000">
+                        Box braids-Ksh 2,000
+                    </option>
+                    <option value="Stitch braids" data-price="1800">
+                        Stitch braids-Ksh 1,800
+                    </option>
+                    <option value="Wig installation" data-price"1,500">
+                        Wig installation-Ksh 1,500
+                    </option>
+                    <option value="Manicure" data-price-"1,000">
+                        Manicure-Ksh 1,000
+                    </option>
+                    <option value="Make-up" data-price-"2,000">
+                        Make-up-Ksh 2,000
+                    </option>
+                </select>
+                <br><br>
+                <h2>CHOOSE ITEMS YOU WANT</h2>
+                <input type="checkbox" class="item" value="Braiding hair" data-price="500">
+                Braiding hair-Ksh 500
+                <br>
+                <input type="checkbox" class="item" value="Shampoo" data-price="400">
+                Shampoo-Ksh 400
+                <br>
+                <input type="checkbox" class="item" value="Hair Oil" data-price="350">
+                Hair Oil-Ksh 350
+                <br>
+                <input type="checkbox" class="item" value="Nail polish" data-price="250">
+                Nail polish-Ksh 250
+                <br>
+                <input type="checkbox" class="item" value="Wig" data-price="2,500">
+                Wig-Ksh 2,500
+                <br><br>
+
+                <label> How Many Packs?</label><br>
+                <input type="number" id="packs" min="1" value="1" required>
+                <br><br>
+                <label>Appointment Date:<?label><br>
+                <input type="date" required>
+                <br><br>
+                 <label>Appointment Time :<?label><br>
+                <input type="time" required>
+                <br><br>
+                <label>Payment Method:</label><br>
+                <select required>
+                    <option value="">Select payment</option>
+                    <option> M-pesa</option>
+                    <option> Cash </option>
+                    <option> Bank Card</option>
+                </select>
+                <br><br>
+                <label> Your Location:</label><br>
+                <input type="text" placeholder="Enter Your Location">
+                <br><br>
+                <label> Additional Comments:</label><br>
+                <textarea rows="5" placeholder="Write your message here class=">
+                </textarea>s
+                <br><br>
+                <h3>OUR PRICE LIST</h3>
+                <div class="price-list">
+                    <p> Knotless Braids-Ksh 2,500</p>
+                    <p> Box Braids-Ksh 2,000</p>
+                    <p> Stitch Braids-Ksh 1,800</p>
+                    <p> Wig installation-Ksh 1,500</p>
+                    <p> Manicure-Ksh 1,000</p>
+                    <p> Makeup-Ksh 2,000</p>
+                    <p> Shampoo-Ksh 400</p>
+                    <p> Hair oil-Ksh 350</p>
+                </div>
+                <br>
+                <h3> Calculate Your Total Price</h4>
+                <button type="button" id="calculate">
+                    Calculate total
+                </button>
+                <div class="total">
+                    Total Price:
+                    <span id="total">0</span>
+                </div>
+                <br>
+                <button type="submit">
+                    Submit Order
+                </button>
+                <button type="reset">
+                    Clear Form
+                </button>
+                <button type="button" id="booknow">
+                    Book Now
+                </button>
+                <p id="merssage" class="message"></p>
+            <form>
+        </body>
+</html>
